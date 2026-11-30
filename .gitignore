@@ -5,3 +5,4 @@ obj/
 .clinerules
 *.app.store
 *.7z
+zip.sh
